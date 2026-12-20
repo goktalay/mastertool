@@ -1,5 +1,10 @@
 # Değişiklikler
 
+## 1.4.0
+- Master UI: Windows masaüstü kabuğu (yüzen dock, üst menü çubuğu, widget'lar, temalar, hareketli duvar kâğıtları)
+  uygulamalar arasına eklendi; diğer uygulamalar gibi Master Tool'dan indirilir, kurulur, güncellenir ve açılır
+  (`C:\Program Files\Mastertool\Master UI`).
+
 ## 1.3.0
 - Video Master: ağ video akışı görüntüleyici (RTSP, RTP, UDP, SRT, RTMP, HLS) uygulamalar arasına eklendi; diğer
   uygulamalar gibi Master Tool'dan indirilir, kurulur, güncellenir ve açılır (`C:\Program Files\Mastertool\Video Master`).
