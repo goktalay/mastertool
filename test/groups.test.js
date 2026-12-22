@@ -24,6 +24,7 @@ test('group alanı olmayan eski katalogda bilinen uygulamalar "apps"', () => {
   assert.equal(groupOf({ app: 'cv' }), 'apps');
   assert.equal(groupOf({ app: 'vm' }), 'apps');
   assert.equal(groupOf({ app: 'mu' }), 'apps');
+  assert.equal(groupOf({ app: 'mpl' }), 'apps');
   assert.deepEqual(splitCatalog(null), { apps: [], tools: [], games: [] });
 });
 
