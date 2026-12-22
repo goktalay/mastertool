@@ -28,6 +28,7 @@ const APPS = [
   { app: 'cv', name: 'Convert Master', site: 'https://convertmaster.app/', version: '1.0.0', size: 112.1 },
   { app: 'vm', name: 'Video Master', site: 'https://videomaster.app/', version: '1.0.0', size: 118.0 },
   { app: 'mu', name: 'Master UI', site: 'https://mastertool.download/master-ui', version: '0.1.0', size: 165.0 },
+  { app: 'mpl', name: 'Master Planner', site: 'https://mastertool.download/master-planner', version: '1.0.0', size: 120.0 },
 ];
 const SAMPLE = {
   tr: { email: 'ornek@example.com', name: 'Örnek Kullanıcı', winUser: 'Ornek', password: 'örnekşifre', locale: 'tr-TR' },

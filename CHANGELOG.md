@@ -1,5 +1,10 @@
 # Değişiklikler
 
+## 1.5.0
+- Master Planner: ArduPilot ve PX4 yer istasyonu (uçuş verisi, uçuş planı, kurulum, ayar, kayıt inceleme) uygulamalar
+  arasına eklendi; diğer uygulamalar gibi Master Tool'dan indirilir, kurulur, güncellenir ve açılır
+  (`C:\Program Files\Mastertool\Master Planner`).
+
 ## 1.4.0
 - Master UI: Windows masaüstü kabuğu (yüzen dock, üst menü çubuğu, widget'lar, temalar, hareketli duvar kâğıtları)
   uygulamalar arasına eklendi; diğer uygulamalar gibi Master Tool'dan indirilir, kurulur, güncellenir ve açılır

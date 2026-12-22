@@ -81,6 +81,7 @@ const DEFAULT_APPS = [
   { app: 'cv', name: 'Convert Master', site: 'https://convertmaster.app/' },
   { app: 'vm', name: 'Video Master', site: 'https://videomaster.app/' },
   { app: 'mu', name: 'Master UI', site: 'https://mastertool.download/master-ui' },
+  { app: 'mpl', name: 'Master Planner', site: 'https://mastertool.download/master-planner' },
 ].map((a) => ({ ...a, group: 'apps', exe: `${a.name}.exe`, install_dir: `Mastertool\\${a.name}`, icon_png: `/brand/${a.app}.png`, icon_svg: `/brand/${a.app}.svg`, license: null, release: null }));
 
 const catalogPath = () => path.join(app.getPath('userData'), 'catalog.json');

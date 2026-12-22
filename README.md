@@ -1,6 +1,6 @@
 # Master Tool
 
-Mastertool ailesinin Windows masaüstü başlatıcısı. SSH Master, FTP Masters, SQL Master, Notepad Master, Convert Master, Video Master ve Master UI'yi
+Mastertool ailesinin Windows masaüstü başlatıcısı. SSH Master, FTP Masters, SQL Master, Notepad Master, Convert Master, Video Master, Master UI ve Master Planner'ı
 **kurulu** ve **kurulu değil** diye iki grupta gösterir:
 
 - Kurulu uygulamaya tıklayınca uygulama açılır (açıksa penceresi öne gelir). Yeni sürüm varsa simgede rozet ve **Güncelle** düğmesi.

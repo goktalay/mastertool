@@ -122,6 +122,7 @@
     'mt.desc.cv': 'Video, resim ve ses dönüştürücü',
     'mt.desc.vm': 'Ağ video akışı görüntüleyici, çözümleyici ve kaydedici (RTSP, RTP, SRT…)',
     'mt.desc.mu': 'Windows masaüstü kabuğu: yüzen dock, üst menü çubuğu, widget\'lar, temalar ve hareketli duvar kâğıtları',
+    'mt.desc.mpl': 'ArduPilot ve PX4 yer istasyonu: uçuş verisi, görev planı, kurulum, ayar ve kayıt inceleme',
 
     'tray.show': 'Master Tool’u göster', 'tray.quit': 'Çıkış', 'tray.none': 'Kurulu uygulama yok',
     'tray.balloonTitle': 'Master Tool arka planda çalışıyor',
@@ -233,6 +234,7 @@
     'mt.desc.cv': 'Video, image and audio converter',
     'mt.desc.vm': 'Network video stream viewer, analyzer and recorder (RTSP, RTP, SRT…)',
     'mt.desc.mu': 'Windows desktop shell: floating dock, top menu bar, widgets, themes and animated wallpapers',
+    'mt.desc.mpl': 'Ground station for ArduPilot and PX4: flight data, mission planning, setup, tuning and log review',
 
     'tray.show': 'Show Master Tool', 'tray.quit': 'Quit', 'tray.none': 'No installed apps',
     'tray.balloonTitle': 'Master Tool is running in the background',
@@ -344,6 +346,7 @@
     'mt.desc.cv': 'Convertisseur vidéo, image et audio',
     'mt.desc.vm': 'Lecteur, analyseur et enregistreur de flux vidéo réseau (RTSP, RTP, SRT…)',
     'mt.desc.mu': 'Interface de bureau pour Windows : dock flottant, barre de menus, widgets, thèmes et fonds d\'écran animés',
+    'mt.desc.mpl': 'Station sol pour ArduPilot et PX4 : données de vol, missions, configuration, réglages et journaux',
 
     'tray.show': 'Afficher Master Tool', 'tray.quit': 'Quitter', 'tray.none': 'Aucune application installée',
     'tray.balloonTitle': 'Master Tool fonctionne en arrière-plan',
@@ -455,6 +458,7 @@
     'mt.desc.cv': 'Video-, Bild- und Audiokonverter',
     'mt.desc.vm': 'Betrachter, Analysator und Rekorder für Netzwerk-Videostreams (RTSP, RTP, SRT…)',
     'mt.desc.mu': 'Desktop-Oberfläche für Windows: schwebendes Dock, Menüleiste, Widgets, Designs und animierte Hintergründe',
+    'mt.desc.mpl': 'Bodenstation für ArduPilot und PX4: Flugdaten, Missionsplanung, Einrichtung, Abstimmung und Logauswertung',
 
     'tray.show': 'Master Tool anzeigen', 'tray.quit': 'Beenden', 'tray.none': 'Keine installierten Apps',
     'tray.balloonTitle': 'Master Tool läuft im Hintergrund',
@@ -566,6 +570,7 @@
     'mt.desc.cv': 'Conversor de vídeo, imagen y audio',
     'mt.desc.vm': 'Visor, analizador y grabador de flujos de vídeo en red (RTSP, RTP, SRT…)',
     'mt.desc.mu': 'Entorno de escritorio para Windows: dock flotante, barra de menús, widgets, temas y fondos animados',
+    'mt.desc.mpl': 'Estación de tierra para ArduPilot y PX4: datos de vuelo, misiones, configuración, ajuste y registros',
 
     'tray.show': 'Mostrar Master Tool', 'tray.quit': 'Salir', 'tray.none': 'No hay aplicaciones instaladas',
     'tray.balloonTitle': 'Master Tool se ejecuta en segundo plano',
@@ -677,6 +682,7 @@
     'mt.desc.cv': 'محوّل الفيديو والصور والصوت',
     'mt.desc.vm': 'عارض ومحلّل ومسجّل لبثّ الفيديو عبر الشبكة (RTSP، RTP، SRT…)',
     'mt.desc.mu': 'واجهة سطح مكتب لويندوز: شريط تطبيقات عائم، شريط قوائم علوي، أدوات مصغّرة، سمات وخلفيات متحركة',
+    'mt.desc.mpl': 'محطة أرضية لـ ArduPilot وPX4: بيانات الطيران، تخطيط المهام، الإعداد، الضبط ومراجعة السجلات',
 
     'tray.show': 'إظهار Master Tool', 'tray.quit': 'خروج', 'tray.none': 'لا توجد تطبيقات مثبّتة',
     'tray.balloonTitle': 'يعمل Master Tool في الخلفية',
@@ -788,6 +794,7 @@
     'mt.desc.cv': '视频、图片和音频转换器',
     'mt.desc.vm': '网络视频流查看、分析与录制工具（RTSP、RTP、SRT…）',
     'mt.desc.mu': 'Windows 桌面外壳：浮动程序坞、顶部菜单栏、小组件、主题和动态壁纸',
+    'mt.desc.mpl': 'ArduPilot 与 PX4 地面站：飞行数据、任务规划、设置、调参和日志分析',
 
     'tray.show': '显示 Master Tool', 'tray.quit': '退出', 'tray.none': '没有已安装的应用',
     'tray.balloonTitle': 'Master Tool 正在后台运行',
@@ -899,6 +906,7 @@
     'mt.desc.cv': 'Конвертер видео, изображений и аудио',
     'mt.desc.vm': 'Просмотр, анализ и запись сетевых видеопотоков (RTSP, RTP, SRT…)',
     'mt.desc.mu': 'Оболочка рабочего стола Windows: плавающий док, строка меню, виджеты, темы и анимированные обои',
+    'mt.desc.mpl': 'Наземная станция для ArduPilot и PX4: полётные данные, миссии, настройка, подбор PID и анализ логов',
 
     'tray.show': 'Показать Master Tool', 'tray.quit': 'Выход', 'tray.none': 'Нет установленных приложений',
     'tray.balloonTitle': 'Master Tool работает в фоне',
